@@ -12,6 +12,10 @@
   <a href="https://github.com/BrunoDomenesDutra/ranmzagt/blob/main/LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-Freeware-orange" alt="Licenca"></a>
 </p>
 
+<p align="center">
+  <strong><a href="/">🇧🇷 Português</a></strong> &nbsp;·&nbsp;   <strong><a href="/index_en.html">🇬🇧 English</a></strong>
+</p>
+
 ---
 
 ## Português
@@ -27,7 +31,7 @@ O **Ranmza GT** captura uma área da tela, reconhece o texto com OCR, traduz e d
 
 Desenvolvido em **Rust** 🦀 — nativo para Windows, sem runtime pesado, com baixo consumo de CPU/memória mesmo rodando junto de um jogo.
 
-📖 **[Manual completo](https://brunodomenesdutra.github.io/ranmzagt/)** &nbsp;&middot;&nbsp; ⬇️ **[Baixar (Releases)](https://github.com/BrunoDomenesDutra/ranmzagt/releases)**
+📖 **[Manual completo](https://brunodomenesdutra.github.io/ranmzagt/)** &nbsp;·&nbsp; ⬇️ **[Baixar (Releases)](https://github.com/BrunoDomenesDutra/ranmzagt/releases)**
 
 ---
 
@@ -44,4 +48,4 @@ Desenvolvido em **Rust** 🦀 — nativo para Windows, sem runtime pesado, com b
 
 Built in **Rust** 🦀 — native for Windows, no heavy runtime, low CPU/memory footprint even while running alongside a game.
 
-📖 **[Full manual](https://brunodomenesdutra.github.io/ranmzagt/)** &nbsp;&middot;&nbsp; ⬇️ **[Download (Releases)](https://github.com/BrunoDomenesDutra/ranmzagt/releases)**
+📖 **[Full manual](https://brunodomenesdutra.github.io/ranmzagt/index_en.html)** &nbsp;·&nbsp; ⬇️ **[Download (Releases)](https://github.com/BrunoDomenesDutra/ranmzagt/releases)**
