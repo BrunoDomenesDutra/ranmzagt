@@ -54,5 +54,3 @@ The program only connects to the internet in these cases, and none of them goes 
 - **Web server:** it only works on your local network and comes off by default.
 
 Logs stay on your PC only. By default, they do not record game text or translations, and API keys never show up in them. The only way a log reaches us is if you send it yourself.
-
-On our side, we only see the download count that GitHub shows on the releases page.
