@@ -400,12 +400,13 @@ jogo "engole" as teclas do Numpad. Os nove botões estão explicados no
 ### Deixando o programa só na bandeja
 
 Ligue **Minimizar para a bandeja** em **Geral › Config** (ou no último passo do guia). Ao
-minimizar a janela de configuração, ela sai da barra de tarefas e o programa fica só no ícone ao
+minimizar ou fechar a janela de configuração, ela sai da barra de tarefas e o programa fica só no ícone ao
 lado do relógio. A legenda, a captura de tela e os atalhos continuam funcionando.
 
 - **Dois cliques no ícone** abrem a janela de novo.
 - **Botão direito no ícone** abre o menu: *Abrir configurações* e *Sair*.
-- O **X** da janela continua fechando o programa.
+- O **X** da janela também manda para a bandeja. Para fechar o programa, use *Sair* no menu do
+  ícone.
 
 No Windows 11, o ícone pode aparecer escondido na seta **^** da bandeja. Arraste-o para fora uma
 vez, e ele fica sempre visível.
@@ -1167,9 +1168,10 @@ agrupamento** em **Overlay › Captura** — ela só afeta o modo Parágrafo.
 nenhuma: marque de novo (`Numpad7` e `Numpad1`). Ao voltar para o monitor anterior, as áreas dele
 voltam sozinhas.
 
-##### "Minimizei e o programa sumiu da barra de tarefas"
+##### "Minimizei ou fechei e o programa sumiu da barra de tarefas"
 → Com **Minimizar para a bandeja** ligado, o programa fica só no ícone ao lado do relógio. Dê
-dois cliques nele para abrir a janela. No Windows 11, o ícone pode estar escondido na seta **^**
+dois cliques nele para abrir a janela, ou clique com o botão direito e escolha *Sair* para fechar o
+programa. No Windows 11, o ícone pode estar escondido na seta **^**
 da bandeja: arraste-o para fora uma vez, e ele fica sempre visível.
 
 ##### "Quero compartilhar meus logs para suporte, mas não quero mostrar o conteúdo do jogo"
@@ -1199,11 +1201,11 @@ O menu tem cinco grupos com sub-itens (**Geral**, **Overlay**, **Tradução**, *
   - *Tema* — Escuro ou Claro.
   - *Daltônico* — paleta de cores acessível para daltonismo.
   - *Escala de cinza* — para acromatopsia.
-- **Bandeja do Windows → Minimizar para a bandeja** — ao minimizar, esta janela sai da barra de
+- **Bandeja do Windows → Minimizar para a bandeja** — ao minimizar ou fechar, esta janela sai da barra de
   tarefas e fica só no ícone ao lado do relógio. A legenda, a captura de tela e os atalhos
   continuam funcionando. Dois cliques no ícone abrem a janela de novo. O botão direito no ícone
-  abre o menu: *Abrir configurações* e *Sair*. O X da janela continua
-  fechando o programa. Vem desligada; também aparece no último passo do guia.
+  abre o menu: *Abrir configurações* e *Sair*. Para fechar o programa,
+  use *Sair* nesse menu. Vem desligada; também aparece no último passo do guia.
 - **Atualizações → Avisar sobre novas versões** — liga o aviso que aparece ao abrir o programa
   quando existe versão mais nova publicada (veja a seção 14).
 - **Atualizações → Verificar agora** — consulta na hora se existe versão nova, mesmo com o

@@ -278,11 +278,11 @@ Turn on the **floating toolbar** in **General › Shortcuts** and trigger everyt
 
 ### Keeping the program only in the tray
 
-Turn on **Minimize to tray** in **General › Config** (or in the last step of the guide). When you minimize the settings window, it leaves the taskbar and the program stays only as the icon next to the clock. Subtitles, screen capture and shortcuts keep working.
+Turn on **Minimize to tray** in **General › Config** (or in the last step of the guide). When you minimize or close the settings window, it leaves the taskbar and the program stays only as the icon next to the clock. Subtitles, screen capture and shortcuts keep working.
 
 - **Double-click the icon** to open the window again.
 - **Right-click the icon** for the menu: *Open settings* and *Exit*.
-- The window **X** still closes the program.
+- The window **X** also sends it to the tray. To close the program, use *Exit* in the icon menu.
 
 On Windows 11, the icon may show up hidden under the **^** arrow in the tray. Drag it out once and it stays visible.
 
@@ -776,8 +776,8 @@ What fixes it, from simplest to most definitive:
 ##### "I switched monitors and the areas disappeared"
 → Each monitor keeps its own areas. The first time you use a monitor, it has no area at all: mark them again (`Numpad7` and `Numpad1`). When you go back to the previous monitor, its areas come back by themselves.
 
-##### "I minimized it and the program disappeared from the taskbar"
-→ With **Minimize to tray** on, the program stays only as the icon next to the clock. Double-click it to open the window. On Windows 11, the icon may be hidden under the **^** arrow in the tray: drag it out once and it stays visible.
+##### "I minimized or closed it and the program disappeared from the taskbar"
+→ With **Minimize to tray** on, the program stays only as the icon next to the clock. Double-click it to open the window, or right-click it and choose *Exit* to close the program. On Windows 11, the icon may be hidden under the **^** arrow in the tray: drag it out once and it stays visible.
 
 ##### "I want to share my logs with support, but I don't want to show the game content"
 → Check in **Debug › Logs** that the "Log captured text and translations" option is **off** (the default) — that way the logs do not show the content of texts and translations, and API keys never show up in them.
@@ -799,7 +799,7 @@ The menu has five groups with sub-items (**General**, **Overlay**, **Translation
   - *Theme* — Dark or Light.
   - *Colorblind* — accessible color palette for color blindness.
   - *Grayscale* — for achromatopsia.
-- **Windows tray → Minimize to tray** — when minimized, this window leaves the taskbar and stays only as the icon next to the clock. Subtitles, screen capture and shortcuts keep working. Double-click the icon to open the window again. Right-click the icon for the menu: *Open settings* and *Exit*. The window X still closes the program. It comes off by default and also shows up in the last step of the guide.
+- **Windows tray → Minimize to tray** — when minimized or closed, this window leaves the taskbar and stays only as the icon next to the clock. Subtitles, screen capture and shortcuts keep working. Double-click the icon to open the window again. Right-click the icon for the menu: *Open settings* and *Exit*. To close the program, use *Exit* in that menu. It comes off by default and also shows up in the last step of the guide.
 - **Updates → Notify me about new versions** — turns on the warning shown when opening the program when a newer version is published (see section 14).
 - **Updates → Check now** — checks right away whether there is a new version, even with the warning off.
 
