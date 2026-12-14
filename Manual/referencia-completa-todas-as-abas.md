@@ -363,7 +363,7 @@ Em vez da caixa escura atrás da tradução, apaga o texto original da captura d
 fundo com um modelo de inpainting rodando dentro do programa — a tradução fica parecendo nativa do
 jogo. Vale para a **captura de tela** (Traduzir e Vision); o Modo Legenda não usa.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217778049"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen

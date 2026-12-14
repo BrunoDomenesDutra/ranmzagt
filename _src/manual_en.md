@@ -176,7 +176,7 @@ Both shortcuts come **with no key**: pick one in *General › Shortcuts* (see [s
 
 > With no area marked, the translation shortcuts do not translate anything: the *"Capture: no area"* alert shows up. Mark the area first.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1218016540"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -198,7 +198,7 @@ When in doubt, start with `Numpad8` in story games and `Numpad9` in menus.
 
 The translation shows up over the game, where the original text was, and disappears by itself after a while. To remove it right away, press **`NumpadDecimal`** (the numpad decimal key).
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217778050"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -543,7 +543,7 @@ By default, the translation shows up **above** the selected area and disappears 
 
 Horizontally, the translation sits in the **middle of the monitor**, wherever the area is. To keep the translation centered on the area, turn off **Center the translation on the monitor** in the *Translation position* card of Overlay › Subtitles. With more than one line on screen, it always sits in the middle of the monitor. With the **Free** position, the translation is centered on the chosen spot, and this option is greyed out.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -627,7 +627,7 @@ In **Overlay › Subtitles**, the first card (*Translation position*) has the **
 
 > In this mode the subtitle is **hidden from screen captures**. That is what stops the OCR from reading its own translation in the next cycle. It only works with programs running **ON THIS PC** (OBS, Game Bar, NVIDIA ShadowPlay, etc). Recording with a capture card, the translation shows anyway.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1218094053"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -1065,7 +1065,7 @@ AI background reconstruction (MI-GAN).
 
 Instead of the dark box behind the translation, it erases the original text from the screen capture and rebuilds the background with an inpainting model running inside the program — the translation looks native to the game. It applies to **screen capture** (Translate and Vision); Subtitle Mode does not use it.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217778049"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
