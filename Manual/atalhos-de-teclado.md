@@ -13,6 +13,7 @@
 | Limpar overlay | `NumpadDecimal` (vírgula do Numpad) | Esconde a tradução da captura de tela |
 | Ligar/desligar legenda | `Numpad0` | Liga a tradução automática contínua (veja seção 9) |
 | Selecionar área da legenda | `Numpad1` | Escolhe onde está a legenda do jogo |
+| Mover a legenda | `Ctrl + Numpad1` | Mostra onde a tradução da legenda aparece, para arrastar com o mouse (veja seção 9) |
 | Mostrar/ocultar áreas | `Numpad2` | Mostra o contorno das áreas configuradas |
 | Mostrar/esconder barra flutuante | `NumpadSubtract` (menos do Numpad) | Abre ou fecha a barra flutuante de botões (veja seção 3) |
 

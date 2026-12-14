@@ -81,7 +81,7 @@ Which engine recognizes the text on screen.
 - **Floating toolbar → Show floating toolbar** — turns on the always-visible button window (see step 2.8). It also opens and closes with the `NumpadSubtract` shortcut, and it **remembers the last position** and size you left it at.
 - **Floating toolbar → Hide the toolbar from recordings and streams** — removes the toolbar from OBS, Game Bar and screenshots. It stays visible to you. Turn it on if the toolbar sits on top of the translated area, so the program does not read its buttons. Off by default.
 
-Thirteen global shortcuts — they work with the game in focus and are paused while the settings window is in the foreground. Each has the **Ctrl / Alt / Shift** modifiers and a main key, chosen among the **Numpad**, **Function** (F1–F12), **Navigation** (arrows, Insert, Delete, Home, End, PageUp, PageDown), **Digits** and **Letters** groups.
+Fourteen global shortcuts — they work with the game in focus and are paused while the settings window is in the foreground. Each has the **Ctrl / Alt / Shift** modifiers and a main key, chosen among the **Numpad**, **Function** (F1–F12), **Navigation** (arrows, Insert, Delete, Home, End, PageUp, PageDown), **Digits** and **Letters** groups.
 
 | Action | Default |
 |---|---|
@@ -96,8 +96,11 @@ Thirteen global shortcuts — they work with the game in focus and are paused wh
 | Clear overlay | `NumpadDecimal` |
 | Toggle subtitles | `Numpad0` |
 | Select subtitle area | `Numpad1` |
+| Move the subtitle | `Ctrl + Numpad1` |
 | Show/hide the selected areas | `Numpad2` |
 | Show/hide floating toolbar | `NumpadSubtract` |
+
+<p align="center"><img src="media/en/geral-atalhos-mover.png" alt="Move the subtitle shortcut in General › Shortcuts" width="820"></p>
 
 > **Letters and digits** as the main key **require** a modifier (Ctrl, Alt or Shift) so they do not conflict with the game, which uses WASD and slots 0–9 all the time. Numpad, F-keys and navigation keys work without a modifier. The Digits and Navigation groups help people on laptops without a numpad.
 
@@ -133,7 +136,8 @@ Subtitle Mode has its **own** appearance, independent from Overlay › Capture.
 <p align="center"><img src="media/en/overlay-legenda.png" alt="Overlay › Subtitles tab" width="820"></p>
 
 - **Translation position → Stick to the detected text** — draws the translation on top of the original line, with the same line breaks, instead of above the area. It shows one line at a time, and a larger font spills over the area. In this mode the subtitle disappears from captures made on this PC — that is what stops the OCR from reading its own translation. See section 9.
-- **Translation position → Center the translation on the monitor** — on by default. The translation above the area sits in the middle of the monitor; off, it is centered on the area. With several lines on screen, it always sits in the middle of the monitor. Greyed out with *Stick to the detected text* on.
+- **Translation position → Where the translation shows** — *Above the area* (default), *Below the area* or *Free*. *Free* uses the spot picked with the **Move the subtitle** shortcut (`Ctrl + Numpad1`). Each monitor keeps its own. Greyed out with *Stick to the detected text* on. See section 9.
+- **Translation position → Center the translation on the monitor** — on by default. The translation sits in the middle of the monitor; off, it is centered on the area. With several lines on screen, it always sits in the middle of the monitor. Greyed out with *Stick to the detected text* on or with the *Free* position.
 - **Text** — *Font*, *Text color* and *Font size* (10–48 px).
 - **Background and Outline** — *Show background* + *Opacity* (10–100%) and *Show outline* + *Outline thickness* (0.5–5 px) + *Outline color*. *Glass effect*, right below *Show background*, blurs the image behind the subtitle instead of only darkening it; *Opacity* also applies to it. Lines with separate backgrounds keep the dark background.
 

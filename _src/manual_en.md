@@ -111,7 +111,7 @@ In **General › Config**, in the **Monitor** card, choose under **Active displa
 The chosen monitor is where area selection, alerts, the area preview and the floating toolbar open, until you drag the toolbar elsewhere. The translation shows up on the monitor where the area was marked.
 
 - **The change applies right away**, no restart.
-- **Each monitor keeps its own areas.** When you switch monitors, the areas of the previous monitor are kept; when you switch back, they come back. The first time you use a monitor, mark the areas on it.
+- **Each monitor keeps its own areas** and the subtitle translation position. When you switch monitors, the previous monitor's are kept; when you switch back, they come back. The first time you use a monitor, mark the areas on it.
 - **Each profile keeps its own monitor.** With one profile per game, each game comes back on its monitor.
 - If the chosen monitor is disconnected, the program uses the Windows primary one.
 
@@ -360,6 +360,7 @@ The API key is the case that matters most: you type it **once** and it applies t
 | Clear overlay | `NumpadDecimal` (numpad decimal) | Hides the screen capture translation |
 | Toggle subtitles | `Numpad0` | Turns on continuous automatic translation (see section 9) |
 | Select subtitle area | `Numpad1` | Chooses where the game subtitle is |
+| Move the subtitle | `Ctrl + Numpad1` | Shows where the subtitle translation appears, to drag it with the mouse (see section 9) |
 | Show/hide the selected areas | `Numpad2` | Shows the outline of the configured areas |
 | Show/hide floating toolbar | `NumpadSubtract` (numpad minus) | Opens or closes the floating button toolbar (see section 3) |
 
@@ -538,9 +539,9 @@ The program always opens with subtitles off. The options are in **Overlay › Su
 
 From then on, the program watches that area several times per second and translates each new text as soon as it shows up and repeats in a second reading. This avoids translating a line that is still being written on screen. If the area stays the same, the program does not even read the text again.
 
-By default, the translation shows up **above** the selected area and disappears by itself a few seconds after the subtitle leaves the game. You can switch that to the translation on top of the original subtitle — that is the next topic.
+By default, the translation shows up **above** the selected area and disappears by itself a few seconds after the subtitle leaves the game. You can put the translation below the area or at any spot on the screen (see *Choosing where the translation shows*, just below), or on top of the original subtitle (see *Stick to the detected text*).
 
-Horizontally, the translation sits in the **middle of the monitor**, wherever the area is. To keep the translation centered on the area, turn off **Center the translation on the monitor** in the *Translation position* card of Overlay › Subtitles. With more than one line on screen, it always sits in the middle of the monitor.
+Horizontally, the translation sits in the **middle of the monitor**, wherever the area is. To keep the translation centered on the area, turn off **Center the translation on the monitor** in the *Translation position* card of Overlay › Subtitles. With more than one line on screen, it always sits in the middle of the monitor. With the **Free** position, the translation is centered on the chosen spot, and this option is greyed out.
 
 <div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
@@ -550,6 +551,54 @@ Horizontally, the translation sits in the **middle of the monitor**, wherever th
 </div>
 
 <p align="center"><i>Subtitle Mode translating by itself, with the translation above the selected area.</i></p>
+
+### Choosing where the translation shows
+
+In **Overlay › Subtitles**, in the *Translation position* card, the **Where the translation shows** list has three options:
+
+| Option | Where the translation sits |
+|---|---|
+| **Above the area** (default) | Right above the selected area |
+| **Below the area** | Right below the selected area |
+| **Free** | At the spot on the screen you pick with the **Move the subtitle** shortcut |
+
+The list is greyed out with *Stick to the detected text* on, because then the translation sits on top of the original line.
+
+### Moving the subtitle with the mouse
+
+The **Move the subtitle** shortcut (default `Ctrl + Numpad1`) shows where the translation will appear and lets you drag it with the mouse. It is the easiest way to pick the position.
+
+1. Mark the subtitle area (`Numpad1`), if you have not yet.
+2. With the game in the foreground, press `Ctrl + Numpad1`. Two boxes show up:
+   - the **Subtitle area**, with a green outline;
+   - a dotted orange box that reads **Subtitle translation**, where the translation shows today.
+3. Drag the orange box wherever you want. You can drag it as many times as you need.
+4. Press `Ctrl + Numpad1` again to save. An alert confirms it: *Subtitle position saved*.
+
+<p align="center"><img src="media/en/legenda-mover.png" alt="Move the subtitle: subtitle area and translation box" width="820"></p>
+
+<p align="center"><i>Right after pressing Ctrl + Numpad1: the subtitle area in green and, above it, the box that shows where the translation appears.</i></p>
+
+Where you drop the box decides the saved position:
+
+| Where the box sits | Saved position |
+|---|---|
+| Outside the subtitle area | **Free**, at the spot where the box is |
+| On the area, in its upper half | **Above the area**: the box snaps above it by itself |
+| On the area, in its lower half | **Below the area**: the box snaps below it by itself |
+
+<p align="center"><img src="media/en/legenda-mover-livre.png" alt="Translation box dragged away from the area" width="820"></p>
+
+<p align="center"><i>Box dragged away from the area: when you save, the position becomes Free and the translation shows there.</i></p>
+
+- **Long translation:** with the Free position and the box dropped below the area, a translation with several lines grows downward. Anywhere else, it grows upward. That way the translation does not cover the original subtitle.
+- **Leave without saving:** right-click the box. Pressing the shortcut without having dragged the box also leaves without changing anything.
+- **Clicking the settings window** leaves the mode and saves the position, like the shortcut.
+- **Each monitor keeps its own position**, along with the areas. When you switch monitors, that monitor's position comes back.
+- With *Stick to the detected text* on, the shortcut only shows an alert, because the translation already sits on top of the original line.
+- The shortcut has no button on the floating toolbar.
+
+> The translation can go off the screen. Example: **Below the area** with the game subtitle at the bottom of the screen. The program does not pull the translation back, because it would land on the original subtitle and be read again. If that happens, pick another position.
 
 ### Ignore text away from the center of the area
 
@@ -774,7 +823,10 @@ What fixes it, from simplest to most definitive:
 → First check that you pressed the right shortcut: `Numpad8` joins the lines (paragraph) and `Numpad9` splits them (line). If the mode is right and it still gets it wrong, adjust the **Grouping sensitivity** in **Overlay › Capture** — it only affects Paragraph mode.
 
 ##### "I switched monitors and the areas disappeared"
-→ Each monitor keeps its own areas. The first time you use a monitor, it has no area at all: mark them again (`Numpad7` and `Numpad1`). When you go back to the previous monitor, its areas come back by themselves.
+→ Each monitor keeps its own areas. The first time you use a monitor, it has no area at all: mark them again (`Numpad7` and `Numpad1`). When you go back to the previous monitor, its areas come back by themselves. The subtitle translation position works the same way: on a new monitor, it starts at *Above the area*.
+
+##### "The subtitle translation went off the screen or got cut off"
+→ With **Below the area** and the game subtitle at the bottom of the screen, there is no room below, and the translation goes past the edge. The same happens with **Above the area** and the subtitle at the top. Press `Ctrl + Numpad1` and drop the box somewhere else, or pick another option in *Where the translation shows*, in Overlay › Subtitles. The program does not pull the translation back by itself, because it would land on the original subtitle and be read again.
 
 ##### "I minimized or closed it and the program disappeared from the taskbar"
 → With **Minimize to tray** on, the program stays only as the icon next to the clock. Double-click it to open the window, or right-click it and choose *Exit* to close the program. On Windows 11, the icon may be hidden under the **^** arrow in the tray: drag it out once and it stays visible.
@@ -867,7 +919,7 @@ Which engine recognizes the text on screen.
 - **Floating toolbar → Show floating toolbar** — turns on the always-visible button window (see step 2.8). It also opens and closes with the `NumpadSubtract` shortcut, and it **remembers the last position** and size you left it at.
 - **Floating toolbar → Hide the toolbar from recordings and streams** — removes the toolbar from OBS, Game Bar and screenshots. It stays visible to you. Turn it on if the toolbar sits on top of the translated area, so the program does not read its buttons. Off by default.
 
-Thirteen global shortcuts — they work with the game in focus and are paused while the settings window is in the foreground. Each has the **Ctrl / Alt / Shift** modifiers and a main key, chosen among the **Numpad**, **Function** (F1–F12), **Navigation** (arrows, Insert, Delete, Home, End, PageUp, PageDown), **Digits** and **Letters** groups.
+Fourteen global shortcuts — they work with the game in focus and are paused while the settings window is in the foreground. Each has the **Ctrl / Alt / Shift** modifiers and a main key, chosen among the **Numpad**, **Function** (F1–F12), **Navigation** (arrows, Insert, Delete, Home, End, PageUp, PageDown), **Digits** and **Letters** groups.
 
 | Action | Default |
 |---|---|
@@ -882,8 +934,11 @@ Thirteen global shortcuts — they work with the game in focus and are paused wh
 | Clear overlay | `NumpadDecimal` |
 | Toggle subtitles | `Numpad0` |
 | Select subtitle area | `Numpad1` |
+| Move the subtitle | `Ctrl + Numpad1` |
 | Show/hide the selected areas | `Numpad2` |
 | Show/hide floating toolbar | `NumpadSubtract` |
+
+<p align="center"><img src="media/en/geral-atalhos-mover.png" alt="Move the subtitle shortcut in General › Shortcuts" width="820"></p>
 
 > **Letters and digits** as the main key **require** a modifier (Ctrl, Alt or Shift) so they do not conflict with the game, which uses WASD and slots 0–9 all the time. Numpad, F-keys and navigation keys work without a modifier. The Digits and Navigation groups help people on laptops without a numpad.
 
@@ -919,7 +974,8 @@ Subtitle Mode has its **own** appearance, independent from Overlay › Capture.
 <p align="center"><img src="media/en/overlay-legenda.png" alt="Overlay › Subtitles tab" width="820"></p>
 
 - **Translation position → Stick to the detected text** — draws the translation on top of the original line, with the same line breaks, instead of above the area. It shows one line at a time, and a larger font spills over the area. In this mode the subtitle disappears from captures made on this PC — that is what stops the OCR from reading its own translation. See section 9.
-- **Translation position → Center the translation on the monitor** — on by default. The translation above the area sits in the middle of the monitor; off, it is centered on the area. With several lines on screen, it always sits in the middle of the monitor. Greyed out with *Stick to the detected text* on.
+- **Translation position → Where the translation shows** — *Above the area* (default), *Below the area* or *Free*. *Free* uses the spot picked with the **Move the subtitle** shortcut (`Ctrl + Numpad1`). Each monitor keeps its own. Greyed out with *Stick to the detected text* on. See section 9.
+- **Translation position → Center the translation on the monitor** — on by default. The translation sits in the middle of the monitor; off, it is centered on the area. With several lines on screen, it always sits in the middle of the monitor. Greyed out with *Stick to the detected text* on or with the *Free* position.
 - **Text** — *Font*, *Text color* and *Font size* (10–48 px).
 - **Background and Outline** — *Show background* + *Opacity* (10–100%) and *Show outline* + *Outline thickness* (0.5–5 px) + *Outline color*. *Glass effect*, right below *Show background*, blurs the image behind the subtitle instead of only darkening it; *Opacity* also applies to it. Lines with separate backgrounds keep the dark background.
 

@@ -13,6 +13,7 @@
 | Clear overlay | `NumpadDecimal` (numpad decimal) | Hides the screen capture translation |
 | Toggle subtitles | `Numpad0` | Turns on continuous automatic translation (see section 9) |
 | Select subtitle area | `Numpad1` | Chooses where the game subtitle is |
+| Move the subtitle | `Ctrl + Numpad1` | Shows where the subtitle translation appears, to drag it with the mouse (see section 9) |
 | Show/hide the selected areas | `Numpad2` | Shows the outline of the configured areas |
 | Show/hide floating toolbar | `NumpadSubtract` (numpad minus) | Opens or closes the floating button toolbar (see section 3) |
 

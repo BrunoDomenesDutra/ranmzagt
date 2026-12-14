@@ -82,9 +82,9 @@ O monitor escolhido é onde abrem a seleção das áreas, os alertas, a prévia 
 flutuante, até você arrastá-la. A tradução aparece no monitor onde a área foi marcada.
 
 - **A troca vale na hora**, sem reiniciar.
-- **Cada monitor guarda as próprias áreas.** Ao trocar de monitor, as áreas do monitor anterior
-  ficam guardadas; ao voltar para ele, elas voltam. No primeiro uso de um monitor, marque as
-  áreas nele.
+- **Cada monitor guarda as próprias áreas** e a posição da tradução da legenda. Ao trocar de
+  monitor, as do monitor anterior ficam guardadas; ao voltar para ele, elas voltam. No primeiro
+  uso de um monitor, marque as áreas nele.
 - **Cada perfil guarda o próprio monitor.** Com um perfil por jogo, cada jogo volta no monitor
   dele.
 - Se o monitor escolhido for desconectado, o programa usa o principal do Windows.

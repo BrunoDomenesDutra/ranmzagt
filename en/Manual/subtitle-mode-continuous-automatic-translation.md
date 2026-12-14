@@ -13,9 +13,9 @@ The program always opens with subtitles off. The options are in **Overlay › Su
 
 From then on, the program watches that area several times per second and translates each new text as soon as it shows up and repeats in a second reading. This avoids translating a line that is still being written on screen. If the area stays the same, the program does not even read the text again.
 
-By default, the translation shows up **above** the selected area and disappears by itself a few seconds after the subtitle leaves the game. You can switch that to the translation on top of the original subtitle — that is the next topic.
+By default, the translation shows up **above** the selected area and disappears by itself a few seconds after the subtitle leaves the game. You can put the translation below the area or at any spot on the screen (see *Choosing where the translation shows*, just below), or on top of the original subtitle (see *Stick to the detected text*).
 
-Horizontally, the translation sits in the **middle of the monitor**, wherever the area is. To keep the translation centered on the area, turn off **Center the translation on the monitor** in the *Translation position* card of Overlay › Subtitles. With more than one line on screen, it always sits in the middle of the monitor.
+Horizontally, the translation sits in the **middle of the monitor**, wherever the area is. To keep the translation centered on the area, turn off **Center the translation on the monitor** in the *Translation position* card of Overlay › Subtitles. With more than one line on screen, it always sits in the middle of the monitor. With the **Free** position, the translation is centered on the chosen spot, and this option is greyed out.
 
 <div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
@@ -25,6 +25,54 @@ Horizontally, the translation sits in the **middle of the monitor**, wherever th
 </div>
 
 <p align="center"><i>Subtitle Mode translating by itself, with the translation above the selected area.</i></p>
+
+## Choosing where the translation shows
+
+In **Overlay › Subtitles**, in the *Translation position* card, the **Where the translation shows** list has three options:
+
+| Option | Where the translation sits |
+|---|---|
+| **Above the area** (default) | Right above the selected area |
+| **Below the area** | Right below the selected area |
+| **Free** | At the spot on the screen you pick with the **Move the subtitle** shortcut |
+
+The list is greyed out with *Stick to the detected text* on, because then the translation sits on top of the original line.
+
+## Moving the subtitle with the mouse
+
+The **Move the subtitle** shortcut (default `Ctrl + Numpad1`) shows where the translation will appear and lets you drag it with the mouse. It is the easiest way to pick the position.
+
+1. Mark the subtitle area (`Numpad1`), if you have not yet.
+2. With the game in the foreground, press `Ctrl + Numpad1`. Two boxes show up:
+   - the **Subtitle area**, with a green outline;
+   - a dotted orange box that reads **Subtitle translation**, where the translation shows today.
+3. Drag the orange box wherever you want. You can drag it as many times as you need.
+4. Press `Ctrl + Numpad1` again to save. An alert confirms it: *Subtitle position saved*.
+
+<p align="center"><img src="media/en/legenda-mover.png" alt="Move the subtitle: subtitle area and translation box" width="820"></p>
+
+<p align="center"><i>Right after pressing Ctrl + Numpad1: the subtitle area in green and, above it, the box that shows where the translation appears.</i></p>
+
+Where you drop the box decides the saved position:
+
+| Where the box sits | Saved position |
+|---|---|
+| Outside the subtitle area | **Free**, at the spot where the box is |
+| On the area, in its upper half | **Above the area**: the box snaps above it by itself |
+| On the area, in its lower half | **Below the area**: the box snaps below it by itself |
+
+<p align="center"><img src="media/en/legenda-mover-livre.png" alt="Translation box dragged away from the area" width="820"></p>
+
+<p align="center"><i>Box dragged away from the area: when you save, the position becomes Free and the translation shows there.</i></p>
+
+- **Long translation:** with the Free position and the box dropped below the area, a translation with several lines grows downward. Anywhere else, it grows upward. That way the translation does not cover the original subtitle.
+- **Leave without saving:** right-click the box. Pressing the shortcut without having dragged the box also leaves without changing anything.
+- **Clicking the settings window** leaves the mode and saves the position, like the shortcut.
+- **Each monitor keeps its own position**, along with the areas. When you switch monitors, that monitor's position comes back.
+- With *Stick to the detected text* on, the shortcut only shows an alert, because the translation already sits on top of the original line.
+- The shortcut has no button on the floating toolbar.
+
+> The translation can go off the screen. Example: **Below the area** with the game subtitle at the bottom of the screen. The program does not pull the translation back, because it would land on the original subtitle and be read again. If that happens, pick another position.
 
 ## Ignore text away from the center of the area
 

@@ -64,7 +64,7 @@ In **General › Config**, in the **Monitor** card, choose under **Active displa
 The chosen monitor is where area selection, alerts, the area preview and the floating toolbar open, until you drag the toolbar elsewhere. The translation shows up on the monitor where the area was marked.
 
 - **The change applies right away**, no restart.
-- **Each monitor keeps its own areas.** When you switch monitors, the areas of the previous monitor are kept; when you switch back, they come back. The first time you use a monitor, mark the areas on it.
+- **Each monitor keeps its own areas** and the subtitle translation position. When you switch monitors, the previous monitor's are kept; when you switch back, they come back. The first time you use a monitor, mark the areas on it.
 - **Each profile keeps its own monitor.** With one profile per game, each game comes back on its monitor.
 - If the chosen monitor is disconnected, the program uses the Windows primary one.
 

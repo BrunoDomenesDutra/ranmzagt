@@ -145,9 +145,9 @@ O monitor escolhido é onde abrem a seleção das áreas, os alertas, a prévia 
 flutuante, até você arrastá-la. A tradução aparece no monitor onde a área foi marcada.
 
 - **A troca vale na hora**, sem reiniciar.
-- **Cada monitor guarda as próprias áreas.** Ao trocar de monitor, as áreas do monitor anterior
-  ficam guardadas; ao voltar para ele, elas voltam. No primeiro uso de um monitor, marque as
-  áreas nele.
+- **Cada monitor guarda as próprias áreas** e a posição da tradução da legenda. Ao trocar de
+  monitor, as do monitor anterior ficam guardadas; ao voltar para ele, elas voltam. No primeiro
+  uso de um monitor, marque as áreas nele.
 - **Cada perfil guarda o próprio monitor.** Com um perfil por jogo, cada jogo volta no monitor
   dele.
 - Se o monitor escolhido for desconectado, o programa usa o principal do Windows.
@@ -504,6 +504,7 @@ perfis, inclusive nos que criar depois.
 | Limpar overlay | `NumpadDecimal` (vírgula do Numpad) | Esconde a tradução da captura de tela |
 | Ligar/desligar legenda | `Numpad0` | Liga a tradução automática contínua (veja seção 9) |
 | Selecionar área da legenda | `Numpad1` | Escolhe onde está a legenda do jogo |
+| Mover a legenda | `Ctrl + Numpad1` | Mostra onde a tradução da legenda aparece, para arrastar com o mouse (veja seção 9) |
 | Mostrar/ocultar áreas | `Numpad2` | Mostra o contorno das áreas configuradas |
 | Mostrar/esconder barra flutuante | `NumpadSubtract` (menos do Numpad) | Abre ou fecha a barra flutuante de botões (veja seção 3) |
 
@@ -791,12 +792,14 @@ novo assim que ele aparece e se repete numa segunda leitura. Isso evita traduzir
 sendo escrita na tela. Se a área ficar igual, o programa nem relê o texto.
 
 Por padrão, a tradução aparece **acima** da área selecionada e some sozinha alguns segundos
-depois de a legenda sumir do jogo. Dá para trocar isso pela tradução em cima da legenda original
-— é o tópico a seguir.
+depois de a legenda sumir do jogo. Dá para pôr a tradução abaixo da área ou em qualquer ponto da
+tela (veja *Escolhendo onde a tradução aparece*, logo abaixo), ou em cima da legenda original
+(veja *Colar no texto detectado*).
 
 Na horizontal, a tradução fica no **meio do monitor**, esteja a área onde estiver. Para deixar a
 tradução no centro da área, desligue **Centralizar a tradução no monitor**, no card *Posição da
 tradução* de Overlay › Legenda. Com mais de uma fala na tela, ela fica sempre no meio do monitor.
+Na posição **Livre**, a tradução fica centrada no ponto escolhido, e essa opção fica apagada.
 
 <div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
@@ -806,6 +809,67 @@ tradução* de Overlay › Legenda. Com mais de uma fala na tela, ela fica sempr
 </div>
 
 <p align="center"><i>Modo Legenda traduzindo sozinho, com a tradução acima da área selecionada.</i></p>
+
+### Escolhendo onde a tradução aparece
+
+Em **Overlay › Legenda**, no card *Posição da tradução*, a lista **Onde a tradução aparece** tem
+três opções:
+
+| Opção | Onde a tradução fica |
+|---|---|
+| **Acima da área** (padrão) | Logo acima da área selecionada |
+| **Abaixo da área** | Logo abaixo da área selecionada |
+| **Livre** | No ponto da tela que você escolher com o atalho **Mover a legenda** |
+
+A lista fica apagada com *Colar no texto detectado* ligado, porque aí a tradução fica em cima da
+fala original.
+
+### Movendo a legenda com o mouse
+
+O atalho **Mover a legenda** (padrão `Ctrl + Numpad1`) mostra onde a tradução vai aparecer e
+deixa você arrastar ela com o mouse. É o jeito mais fácil de escolher a posição.
+
+1. Marque a área da legenda (`Numpad1`), se ainda não marcou.
+2. Com o jogo em primeiro plano, aperte `Ctrl + Numpad1`. Aparecem duas caixas:
+   - a **Área da legenda**, com contorno verde;
+   - uma caixa laranja pontilhada escrita **Tradução da legenda**, no lugar onde a tradução
+     aparece hoje.
+3. Arraste a caixa laranja para onde quiser. Dá para arrastar quantas vezes precisar.
+4. Aperte `Ctrl + Numpad1` de novo para salvar. Um alerta confirma: *Posição da legenda salva*.
+
+<p align="center"><img src="media/legenda-mover.png" alt="Mover a legenda: área da legenda e caixa da tradução" width="820"></p>
+
+<p align="center"><i>Logo depois de apertar Ctrl + Numpad1: a área da legenda em verde e, acima
+dela, a caixa que mostra onde a tradução aparece.</i></p>
+
+O lugar onde você solta a caixa decide a posição salva:
+
+| Onde a caixa fica | Posição salva |
+|---|---|
+| Fora da área da legenda | **Livre**, no ponto onde a caixa ficou |
+| Em cima da área, na metade de cima | **Acima da área**: a caixa encaixa sozinha acima dela |
+| Em cima da área, na metade de baixo | **Abaixo da área**: a caixa encaixa sozinha abaixo dela |
+
+<p align="center"><img src="media/legenda-mover-livre.png" alt="Caixa da tradução arrastada para fora da área" width="820"></p>
+
+<p align="center"><i>Caixa arrastada para longe da área: ao salvar, a posição vira Livre e a
+tradução passa a aparecer ali.</i></p>
+
+- **Tradução longa:** na posição Livre, com a caixa solta abaixo da área, uma tradução de várias
+  linhas cresce para baixo. Nos outros lugares, ela cresce para cima. Assim a tradução não cobre
+  a legenda original.
+- **Sair sem salvar:** clique na caixa com o botão direito. Apertar o atalho sem ter arrastado a
+  caixa também sai sem mudar nada.
+- **Clicar na janela de configurações** sai do modo e salva a posição, como o atalho.
+- **Cada monitor guarda a própria posição**, junto com as áreas. Ao trocar de monitor, a posição
+  daquele monitor volta.
+- Com *Colar no texto detectado* ligado, o atalho só mostra um alerta, porque a tradução já fica
+  em cima da fala original.
+- O atalho não tem botão na barra flutuante.
+
+> A tradução pode sair da tela. Exemplo: **Abaixo da área** com a legenda do jogo no pé da tela.
+> O programa não puxa a tradução de volta, porque ela cairia em cima da legenda original e seria
+> lida de novo. Se isso acontecer, escolha outra posição.
 
 ### Ignorar texto fora do centro da área
 
@@ -1166,7 +1230,15 @@ agrupamento** em **Overlay › Captura** — ela só afeta o modo Parágrafo.
 ##### "Troquei de monitor e as áreas sumiram"
 → Cada monitor guarda as próprias áreas. Na primeira vez que você usa um monitor, ele não tem área
 nenhuma: marque de novo (`Numpad7` e `Numpad1`). Ao voltar para o monitor anterior, as áreas dele
-voltam sozinhas.
+voltam sozinhas. A posição da tradução da legenda funciona do mesmo jeito: num monitor novo, ela
+começa em *Acima da área*.
+
+##### "A tradução da legenda saiu da tela ou ficou cortada"
+→ Com **Abaixo da área** e a legenda do jogo no pé da tela, não sobra espaço embaixo, e a
+tradução sai pela borda. O mesmo acontece com **Acima da área** e a legenda no topo. Aperte
+`Ctrl + Numpad1` e solte a caixa em outro lugar, ou escolha outra opção em *Onde a tradução
+aparece*, em Overlay › Legenda. O programa não puxa a tradução de volta sozinho, porque ela
+cairia em cima da legenda original e seria lida de novo.
 
 ##### "Minimizei ou fechei e o programa sumiu da barra de tarefas"
 → Com **Minimizar para a bandeja** ligado, o programa fica só no ícone ao lado do relógio. Dê
@@ -1317,7 +1389,7 @@ Qual motor reconhece o texto na tela.
   Game Bar e de screenshots. Ela continua visível para você. Ligue se a barra ficar em cima da
   área traduzida, para o programa não ler os botões. Vem desligada.
 
-Treze atalhos globais — funcionam com o jogo em foco e ficam pausados enquanto a janela de
+Catorze atalhos globais — funcionam com o jogo em foco e ficam pausados enquanto a janela de
 configuração está em primeiro plano. Cada um tem os modificadores **Ctrl / Alt / Shift** e uma
 tecla principal, escolhida entre os grupos **Numpad**, **Função** (F1–F12), **Navegação**
 (setas, Insert, Delete, Home, End, PageUp, PageDown), **Números** e **Letras**.
@@ -1335,8 +1407,11 @@ tecla principal, escolhida entre os grupos **Numpad**, **Função** (F1–F12), 
 | Limpar overlay | `NumpadDecimal` |
 | Ligar/desligar legenda | `Numpad0` |
 | Selecionar área da legenda | `Numpad1` |
+| Mover a legenda | `Ctrl + Numpad1` |
 | Mostrar/ocultar áreas | `Numpad2` |
 | Mostrar/esconder barra flutuante | `NumpadSubtract` |
+
+<p align="center"><img src="media/geral-atalhos-mover.png" alt="Atalho Mover a legenda em Geral › Atalhos" width="820"></p>
 
 > **Letras e números** como tecla principal **exigem** um modificador (Ctrl, Alt ou Shift) para
 > não conflitar com o jogo, que usa WASD e os slots 0–9 o tempo todo. Numpad, F-keys e teclas de
@@ -1391,9 +1466,12 @@ O Modo Legenda tem aparência **própria**, independente de Overlay › Captura.
   original, com as mesmas quebras de linha, em vez de acima da área. Mostra uma fala por vez, e
   fonte maior transborda a área. Nesse modo a legenda some das capturas feitas neste PC — é o que
   impede o OCR de reler a própria tradução. Ver a seção 9.
+- **Posição da tradução → Onde a tradução aparece** — *Acima da área* (padrão), *Abaixo da área*
+  ou *Livre*. *Livre* usa o ponto escolhido com o atalho **Mover a legenda** (`Ctrl + Numpad1`).
+  Cada monitor guarda a sua. Apagada com *Colar no texto detectado* ligado. Ver a seção 9.
 - **Posição da tradução → Centralizar a tradução no monitor** — ligada por padrão. A tradução
-  acima da área fica no meio do monitor; desligada, no centro da área. Com várias falas na tela,
-  fica sempre no meio do monitor. Apagada com *Colar no texto detectado* ligado.
+  fica no meio do monitor; desligada, no centro da área. Com várias falas na tela, fica sempre no
+  meio do monitor. Apagada com *Colar no texto detectado* ligado ou na posição *Livre*.
 - **Texto** — *Fonte*, *Cor do texto* e *Tamanho da fonte* (10–48 px).
 - **Fundo e Contorno** — *Mostrar fundo* + *Opacidade* (10–100%) e *Mostrar contorno* +
   *Espessura do contorno* (0,5–5 px) + *Cor do contorno*. *Efeito de vidro*, logo abaixo de
