@@ -129,7 +129,7 @@ Both shortcuts come **with no key**: pick one in *General › Shortcuts* (see [s
 
 > With no area marked, the translation shortcuts do not translate anything: the *"Capture: no area"* alert shows up. Mark the area first.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1218016540"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -151,7 +151,7 @@ When in doubt, start with `Numpad8` in story games and `Numpad9` in menus.
 
 The translation shows up over the game, where the original text was, and disappears by itself after a while. To remove it right away, press **`NumpadDecimal`** (the numpad decimal key).
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217778050"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen

@@ -28,7 +28,7 @@ tradução no centro da área, desligue **Centralizar a tradução no monitor**,
 tradução* de Overlay › Legenda. Com mais de uma fala na tela, ela fica sempre no meio do monitor.
 Na posição **Livre**, a tradução fica centrada no ponto escolhido, e essa opção fica apagada.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -140,7 +140,7 @@ jogo estivesse legendado no seu idioma.
 > a própria tradução no ciclo seguinte. Funciona só com programas rodando **NESTE PC** (OBS, Game
 > Bar, NVIDIA ShadowPlay, etc). Gravando por placa de captura, a tradução aparece assim mesmo.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1218094053"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen

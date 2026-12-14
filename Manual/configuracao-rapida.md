@@ -199,7 +199,7 @@ continua com uma área só.
 > Sem área marcada, os atalhos de tradução não traduzem nada: aparece o alerta *"Captura sem
 > área"*. Marque a área primeiro.
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1218016540"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
@@ -223,7 +223,7 @@ Na dúvida, comece pelo `Numpad8` em jogos de história e pelo `Numpad9` em menu
 A tradução aparece por cima do jogo, na posição do texto original, e some sozinha depois de um
 tempo. Para tirá-la na hora, aperte **`NumpadDecimal`** (a vírgula do teclado numérico).
 
-<div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
+<div style="position:relative;aspect-ratio:16/9;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217778050"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
           allow="fullscreen; picture-in-picture" allowfullscreen
