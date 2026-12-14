@@ -134,7 +134,7 @@ Qual motor reconhece o texto na tela.
   Game Bar e de screenshots. Ela continua visível para você. Ligue se a barra ficar em cima da
   área traduzida, para o programa não ler os botões. Vem desligada.
 
-Treze atalhos globais — funcionam com o jogo em foco e ficam pausados enquanto a janela de
+Catorze atalhos globais — funcionam com o jogo em foco e ficam pausados enquanto a janela de
 configuração está em primeiro plano. Cada um tem os modificadores **Ctrl / Alt / Shift** e uma
 tecla principal, escolhida entre os grupos **Numpad**, **Função** (F1–F12), **Navegação**
 (setas, Insert, Delete, Home, End, PageUp, PageDown), **Números** e **Letras**.
@@ -152,8 +152,11 @@ tecla principal, escolhida entre os grupos **Numpad**, **Função** (F1–F12), 
 | Limpar overlay | `NumpadDecimal` |
 | Ligar/desligar legenda | `Numpad0` |
 | Selecionar área da legenda | `Numpad1` |
+| Mover a legenda | `Ctrl + Numpad1` |
 | Mostrar/ocultar áreas | `Numpad2` |
 | Mostrar/esconder barra flutuante | `NumpadSubtract` |
+
+<p align="center"><img src="media/geral-atalhos-mover.png" alt="Atalho Mover a legenda em Geral › Atalhos" width="820"></p>
 
 > **Letras e números** como tecla principal **exigem** um modificador (Ctrl, Alt ou Shift) para
 > não conflitar com o jogo, que usa WASD e os slots 0–9 o tempo todo. Numpad, F-keys e teclas de
@@ -208,9 +211,12 @@ O Modo Legenda tem aparência **própria**, independente de Overlay › Captura.
   original, com as mesmas quebras de linha, em vez de acima da área. Mostra uma fala por vez, e
   fonte maior transborda a área. Nesse modo a legenda some das capturas feitas neste PC — é o que
   impede o OCR de reler a própria tradução. Ver a seção 9.
+- **Posição da tradução → Onde a tradução aparece** — *Acima da área* (padrão), *Abaixo da área*
+  ou *Livre*. *Livre* usa o ponto escolhido com o atalho **Mover a legenda** (`Ctrl + Numpad1`).
+  Cada monitor guarda a sua. Apagada com *Colar no texto detectado* ligado. Ver a seção 9.
 - **Posição da tradução → Centralizar a tradução no monitor** — ligada por padrão. A tradução
-  acima da área fica no meio do monitor; desligada, no centro da área. Com várias falas na tela,
-  fica sempre no meio do monitor. Apagada com *Colar no texto detectado* ligado.
+  fica no meio do monitor; desligada, no centro da área. Com várias falas na tela, fica sempre no
+  meio do monitor. Apagada com *Colar no texto detectado* ligado ou na posição *Livre*.
 - **Texto** — *Fonte*, *Cor do texto* e *Tamanho da fonte* (10–48 px).
 - **Fundo e Contorno** — *Mostrar fundo* + *Opacidade* (10–100%) e *Mostrar contorno* +
   *Espessura do contorno* (0,5–5 px) + *Cor do contorno*. *Efeito de vidro*, logo abaixo de

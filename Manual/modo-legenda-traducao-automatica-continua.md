@@ -19,12 +19,14 @@ novo assim que ele aparece e se repete numa segunda leitura. Isso evita traduzir
 sendo escrita na tela. Se a área ficar igual, o programa nem relê o texto.
 
 Por padrão, a tradução aparece **acima** da área selecionada e some sozinha alguns segundos
-depois de a legenda sumir do jogo. Dá para trocar isso pela tradução em cima da legenda original
-— é o tópico a seguir.
+depois de a legenda sumir do jogo. Dá para pôr a tradução abaixo da área ou em qualquer ponto da
+tela (veja *Escolhendo onde a tradução aparece*, logo abaixo), ou em cima da legenda original
+(veja *Colar no texto detectado*).
 
 Na horizontal, a tradução fica no **meio do monitor**, esteja a área onde estiver. Para deixar a
 tradução no centro da área, desligue **Centralizar a tradução no monitor**, no card *Posição da
 tradução* de Overlay › Legenda. Com mais de uma fala na tela, ela fica sempre no meio do monitor.
+Na posição **Livre**, a tradução fica centrada no ponto escolhido, e essa opção fica apagada.
 
 <div style="position:relative;padding-top:56.25%;max-width:820px;margin:0 auto">
   <iframe src="https://player.vimeo.com/video/1217784520"
@@ -34,6 +36,67 @@ tradução* de Overlay › Legenda. Com mais de uma fala na tela, ela fica sempr
 </div>
 
 <p align="center"><i>Modo Legenda traduzindo sozinho, com a tradução acima da área selecionada.</i></p>
+
+## Escolhendo onde a tradução aparece
+
+Em **Overlay › Legenda**, no card *Posição da tradução*, a lista **Onde a tradução aparece** tem
+três opções:
+
+| Opção | Onde a tradução fica |
+|---|---|
+| **Acima da área** (padrão) | Logo acima da área selecionada |
+| **Abaixo da área** | Logo abaixo da área selecionada |
+| **Livre** | No ponto da tela que você escolher com o atalho **Mover a legenda** |
+
+A lista fica apagada com *Colar no texto detectado* ligado, porque aí a tradução fica em cima da
+fala original.
+
+## Movendo a legenda com o mouse
+
+O atalho **Mover a legenda** (padrão `Ctrl + Numpad1`) mostra onde a tradução vai aparecer e
+deixa você arrastar ela com o mouse. É o jeito mais fácil de escolher a posição.
+
+1. Marque a área da legenda (`Numpad1`), se ainda não marcou.
+2. Com o jogo em primeiro plano, aperte `Ctrl + Numpad1`. Aparecem duas caixas:
+   - a **Área da legenda**, com contorno verde;
+   - uma caixa laranja pontilhada escrita **Tradução da legenda**, no lugar onde a tradução
+     aparece hoje.
+3. Arraste a caixa laranja para onde quiser. Dá para arrastar quantas vezes precisar.
+4. Aperte `Ctrl + Numpad1` de novo para salvar. Um alerta confirma: *Posição da legenda salva*.
+
+<p align="center"><img src="media/legenda-mover.png" alt="Mover a legenda: área da legenda e caixa da tradução" width="820"></p>
+
+<p align="center"><i>Logo depois de apertar Ctrl + Numpad1: a área da legenda em verde e, acima
+dela, a caixa que mostra onde a tradução aparece.</i></p>
+
+O lugar onde você solta a caixa decide a posição salva:
+
+| Onde a caixa fica | Posição salva |
+|---|---|
+| Fora da área da legenda | **Livre**, no ponto onde a caixa ficou |
+| Em cima da área, na metade de cima | **Acima da área**: a caixa encaixa sozinha acima dela |
+| Em cima da área, na metade de baixo | **Abaixo da área**: a caixa encaixa sozinha abaixo dela |
+
+<p align="center"><img src="media/legenda-mover-livre.png" alt="Caixa da tradução arrastada para fora da área" width="820"></p>
+
+<p align="center"><i>Caixa arrastada para longe da área: ao salvar, a posição vira Livre e a
+tradução passa a aparecer ali.</i></p>
+
+- **Tradução longa:** na posição Livre, com a caixa solta abaixo da área, uma tradução de várias
+  linhas cresce para baixo. Nos outros lugares, ela cresce para cima. Assim a tradução não cobre
+  a legenda original.
+- **Sair sem salvar:** clique na caixa com o botão direito. Apertar o atalho sem ter arrastado a
+  caixa também sai sem mudar nada.
+- **Clicar na janela de configurações** sai do modo e salva a posição, como o atalho.
+- **Cada monitor guarda a própria posição**, junto com as áreas. Ao trocar de monitor, a posição
+  daquele monitor volta.
+- Com *Colar no texto detectado* ligado, o atalho só mostra um alerta, porque a tradução já fica
+  em cima da fala original.
+- O atalho não tem botão na barra flutuante.
+
+> A tradução pode sair da tela. Exemplo: **Abaixo da área** com a legenda do jogo no pé da tela.
+> O programa não puxa a tradução de volta, porque ela cairia em cima da legenda original e seria
+> lida de novo. Se isso acontecer, escolha outra posição.
 
 ## Ignorar texto fora do centro da área
 

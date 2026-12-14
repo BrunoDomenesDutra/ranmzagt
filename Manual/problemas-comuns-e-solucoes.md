@@ -151,7 +151,15 @@ agrupamento** em **Overlay › Captura** — ela só afeta o modo Parágrafo.
 #### "Troquei de monitor e as áreas sumiram"
 → Cada monitor guarda as próprias áreas. Na primeira vez que você usa um monitor, ele não tem área
 nenhuma: marque de novo (`Numpad7` e `Numpad1`). Ao voltar para o monitor anterior, as áreas dele
-voltam sozinhas.
+voltam sozinhas. A posição da tradução da legenda funciona do mesmo jeito: num monitor novo, ela
+começa em *Acima da área*.
+
+#### "A tradução da legenda saiu da tela ou ficou cortada"
+→ Com **Abaixo da área** e a legenda do jogo no pé da tela, não sobra espaço embaixo, e a
+tradução sai pela borda. O mesmo acontece com **Acima da área** e a legenda no topo. Aperte
+`Ctrl + Numpad1` e solte a caixa em outro lugar, ou escolha outra opção em *Onde a tradução
+aparece*, em Overlay › Legenda. O programa não puxa a tradução de volta sozinho, porque ela
+cairia em cima da legenda original e seria lida de novo.
 
 #### "Minimizei ou fechei e o programa sumiu da barra de tarefas"
 → Com **Minimizar para a bandeja** ligado, o programa fica só no ícone ao lado do relógio. Dê

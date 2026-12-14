@@ -78,7 +78,10 @@ What fixes it, from simplest to most definitive:
 → First check that you pressed the right shortcut: `Numpad8` joins the lines (paragraph) and `Numpad9` splits them (line). If the mode is right and it still gets it wrong, adjust the **Grouping sensitivity** in **Overlay › Capture** — it only affects Paragraph mode.
 
 #### "I switched monitors and the areas disappeared"
-→ Each monitor keeps its own areas. The first time you use a monitor, it has no area at all: mark them again (`Numpad7` and `Numpad1`). When you go back to the previous monitor, its areas come back by themselves.
+→ Each monitor keeps its own areas. The first time you use a monitor, it has no area at all: mark them again (`Numpad7` and `Numpad1`). When you go back to the previous monitor, its areas come back by themselves. The subtitle translation position works the same way: on a new monitor, it starts at *Above the area*.
+
+#### "The subtitle translation went off the screen or got cut off"
+→ With **Below the area** and the game subtitle at the bottom of the screen, there is no room below, and the translation goes past the edge. The same happens with **Above the area** and the subtitle at the top. Press `Ctrl + Numpad1` and drop the box somewhere else, or pick another option in *Where the translation shows*, in Overlay › Subtitles. The program does not pull the translation back by itself, because it would land on the original subtitle and be read again.
 
 #### "I minimized or closed it and the program disappeared from the taskbar"
 → With **Minimize to tray** on, the program stays only as the icon next to the clock. Double-click it to open the window, or right-click it and choose *Exit* to close the program. On Windows 11, the icon may be hidden under the **^** arrow in the tray: drag it out once and it stays visible.
