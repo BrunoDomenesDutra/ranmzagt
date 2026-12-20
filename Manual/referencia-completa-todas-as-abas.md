@@ -193,7 +193,8 @@ Aparência da tradução da captura de tela.
   - *Mostrar fundo* + *Opacidade do fundo* (10–100%) — caixa escura atrás do texto.
   - *Efeito de vidro* — borra a imagem atrás de cada bloco em vez de só escurecer. Só liga com
     *Mostrar fundo* ativo. A *Opacidade do fundo* também vale para ele: quanto maior, mais escuro
-    e menos borrado. Quando o Inpaint gera o fundo, o vidro não aparece.
+    e menos borrado. Quando o Inpaint gera o fundo, o vidro não aparece. Em texto inclinado, a caixa
+    escura aparece no lugar dele.
   - *Mostrar contorno* + *Espessura* (0,5–5 px) + *Cor do contorno* — contorno ao redor de cada
     letra.
 - **Ajuste Fino do Modo Parágrafo → Sensibilidade do agrupamento** (0,5–3,0) — valores menores

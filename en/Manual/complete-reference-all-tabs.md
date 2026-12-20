@@ -125,7 +125,7 @@ How the screen capture translation looks.
   - *Auto-fit* — shrinks the font until the text fits where the original was. **On by default.**
 - **Background and Outline** — can be on together or separately.
   - *Show background* + *Background opacity* (10–100%) — dark box behind the text.
-  - *Glass effect* — blurs the image behind each block instead of only darkening it. It only turns on with *Show background* on. *Background opacity* also applies to it: higher values look darker and show less blur. When Inpaint generates the background, the glass does not show.
+  - *Glass effect* — blurs the image behind each block instead of only darkening it. It only turns on with *Show background* on. *Background opacity* also applies to it: higher values look darker and show less blur. When Inpaint generates the background, the glass does not show. On slanted text, the dark box shows instead.
   - *Show outline* + *Thickness* (0.5–5 px) + *Outline color* — outline around each letter.
 - **Paragraph Mode Fine-Tuning → Grouping sensitivity** (0.5–3.0) — lower values separate paragraphs more easily; higher values join more distant lines into one block. The mode itself (paragraph or line) **is not chosen here**: it is decided at capture time, by the shortcut — `Numpad8` (paragraph) or `Numpad9` (line).
 

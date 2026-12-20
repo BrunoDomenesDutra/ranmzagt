@@ -29,7 +29,7 @@ No card **Fundo e Contorno**:
   instante antes e se atualiza de tempos em tempos, por exemplo a cada tradução nova. Ele fica logo abaixo de
   *Mostrar fundo* e só liga com o fundo ativo. A *Opacidade do fundo* também vale para ele:
   quanto maior, mais escuro e menos borrado. Quando o Inpaint reconstrói o fundo, o vidro não
-  aparece. No Windows 11 a caixa tem os cantos arredondados; no Windows 10, retos.
+  aparece. Em texto inclinado, a caixa escura aparece no lugar do vidro. No Windows 11 a caixa tem os cantos arredondados; no Windows 10, retos.
 
 ## Quanto tempo a tradução fica na tela
 
